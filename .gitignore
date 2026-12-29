@@ -1,0 +1,14 @@
+# Compiled executable
+*.exe
+dpi_engine
+
+# Generated output
+filtered.pcap
+youtube_blocked.pcap
+
+# IDE files
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
